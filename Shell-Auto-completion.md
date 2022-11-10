@@ -76,4 +76,3 @@ ln -s "$HOME/.krew/store/tmux-exec/v0.3.0/bin/kubectl_complete-tmux_exec" "$HOME
 ```
 
 Finally verify if it is on the `PATH` again by `which kubectl_complete-tmux_exec`.
-```
