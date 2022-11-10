@@ -72,7 +72,7 @@ Currently, Krew does not support installing the completion script automatically 
 
 (Replace `v0.4.0` with the plugin version you are using)
 ```sh
-ln -s "$HOME/.krew/store/tmux-exec/v0.3.0/bin/kubectl_complete-tmux_exec" "$HOME/.krew/bin/kubectl_complete-tmux_exec"
+ln -s "$HOME/.krew/store/tmux-exec/v0.4.0/bin/kubectl_complete-tmux_exec" "$HOME/.krew/bin/kubectl_complete-tmux_exec"
 ```
 
 Finally verify if it is on the `PATH` again by `which kubectl_complete-tmux_exec`.
