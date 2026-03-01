@@ -4,21 +4,8 @@
 
 The plugin needs the following programs:
 
- * gnu-getopt(1)
  * tmux(1)
-
-Since the `getopt` in GNU-Linux is by default the GNU's one, it is not required to install `gnu-getopt` again.
-
-## Install gnu-getopt
-
-> Only for MacOS
-
-```sh
-brew install gnu-getopt
-
-# add the following lines to your rc file.
-export GNU_GETOPT_PREFIX="$(brew --prefix gnu-getopt)"
-```
+ * gnu-getopt(1) *(no longer required since v0.5.0)*
 
 ## Install Tmux
 
@@ -34,3 +21,19 @@ brew install tmux
 ```
 
 Or, build from its source. ([Tmux's Wiki: Installing](https://github.com/tmux/tmux/wiki/Installing))
+
+## Install gnu-getopt
+
+> **IMPORTANT**: No longer required since v0.5.0
+>
+> The dependency on gnu-getopt has been removed. If you are using version v0.5.0 or later, you can skip this section entirely.
+> The plugin now uses a built-in argument parser that works natively on all supported platforms, including macOS.
+
+> **WARNING**: The following instructions apply only to macOS users running versions prior to v0.5.0:
+
+```sh
+brew install gnu-getopt
+
+# add the following lines to your rc file.
+export GNU_GETOPT_PREFIX="$(brew --prefix gnu-getopt)"
+```
